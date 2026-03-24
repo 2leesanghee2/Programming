@@ -19,6 +19,8 @@ let count=0;
 
 const resultH1=document.getElementById("result");
 const plusButton = document.getElementsByClassName("plusBtn")[0];
+const plus2Button = document.getElementById("plus2Btn");
+const minusBtn = document.getElementById("minusBtn");
 
 
 // plusButton.addEventListener('click', ()=>{
@@ -27,13 +29,24 @@ const plusButton = document.getElementsByClassName("plusBtn")[0];
 //     //숫자 표시하자
 //     resultH1.innerHTML=count;
 // });
-plusButton.onclick=()=>{
+// plusButton.onclick=()=>{
+//     //숫자 증가하자
+//     count++;
+//     //숫자 표시하자
+//     resultH1.innerHTML=count;
+// };
+    
+function plus(number=1){
      //숫자 증가하자
-     count++;
-     //숫자 표시하자
-     resultH1.innerHTML=count;
-};
+    count+=number;
+    //숫자 표시하자
+    resultH1.innerHTML=count;
+}
 
+
+
+
+    
 
 // (함수정의)();
 // (함수정의(){
