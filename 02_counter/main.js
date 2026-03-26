@@ -1,5 +1,5 @@
 // //html->js
-let count=0;
+let count=100;
 // const number = document.getElementById('num');
 // const addButton = document.getElementById('add');
 
@@ -35,7 +35,7 @@ const minusBtn = document.getElementById("minusBtn");
 //     //숫자 표시하자
 //     resultH1.innerHTML=count;
 // };
-    
+resultH1.innerHTML=count;    
 function plus(number=1){
      //숫자 증가하자
     count+=number;
@@ -52,3 +52,5 @@ function plus(number=1){
 // (함수정의(){
 
 // })()
+
+//한가지 요구사항이 바뀔때 두군데 이상이 바뀌는 코드는 매우 별로다. 꼬옥 바꾸자? 에라에라
